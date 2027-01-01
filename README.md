@@ -24,6 +24,20 @@ I am currently pursuing B.E. in Electrical and Electronics Engineering at Sri Ra
 - Embedded Systems
 - Circuit Design
 - Emerging Technologies
+## Technical Skills
+
+**Programming**
+- C (Fundamentals)
+- Python (Learning)
+
+**Tools**
+- GitHub
+- LeetCode
+
+**Engineering**
+- Electrical Circuit Fundamentals
+- Basic Circuit Design
+- Electrical Machines
 
 ## My Goals
 - Strengthen my technical knowledge.
