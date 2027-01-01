@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Arya M. S
 
-<!--
-**ariya220077-rgb/ariya220077-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electrical & Electronics Engineering Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently pursuing B.E. in Electrical and Electronics Engineering at Sri Ramakrishna Engineering College, Coimbatore.
+
+## About Me
+- Interested in hardware and electrical technologies.
+- Learning Python and programming fundamentals.
+- Practising problem-solving through coding challenges.
+- Exploring innovative engineering projects.
+
+## Currently Learning
+- Python Programming
+- Data Structures and Algorithms
+- Electrical Engineering Fundamentals
+- Git and GitHub
+
+## Areas of Interest
+- Electrical and Electronics
+- Hardware Technologies
+- Embedded Systems
+- Circuit Design
+- Emerging Technologies
+
+## My Goals
+- Strengthen my technical knowledge.
+- Develop programming and problem-solving skills.
+- Build practical engineering projects.
+- Explore new technologies.
+
+## Connect With Me
+- LinkedIn: Add your LinkedIn profile URL here
+
+---
+
+**Learn | Build | Explore | Grow**
